@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-label="Male profile illustration">
+  <rect width="420" height="420" rx="48" fill="#101820"/>
+  <circle cx="210" cy="156" r="86" fill="#dff6ff" opacity="0.18"/>
+  <path d="M94 356c16-72 68-114 116-114s100 42 116 114" fill="#24a778"/>
+  <path d="M149 356l29-96h64l29 96z" fill="#ffffff"/>
+  <path d="M176 258l34 46 34-46z" fill="#101820"/>
+  <path d="M139 356c9-48 28-86 58-112l13 60-24 52zM281 356c-9-48-28-86-58-112l-13 60 24 52z" fill="#0f2430"/>
+  <path d="M144 138c0-52 31-86 72-86 42 0 72 33 72 86v30c0 52-32 89-72 89s-72-37-72-89z" fill="#f1c7a8"/>
+  <path d="M136 136c5-56 40-88 88-88 36 0 68 19 78 50 9 27-1 53-14 68-3-24-15-43-38-54-32 19-72 22-114 24z" fill="#263238"/>
+  <path d="M154 147c-16 2-27 15-24 32 3 18 16 26 32 24zM266 147c16 2 27 15 24 32-3 18-16 26-32 24z" fill="#f1c7a8"/>
+  <path d="M178 160h1M241 160h1" stroke="#101820" stroke-width="12" stroke-linecap="round"/>
+  <path d="M194 207c11 9 28 9 39 0" fill="none" stroke="#101820" stroke-width="8" stroke-linecap="round"/>
+  <path d="M191 185h38" stroke="#d99f7f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M159 118c30-8 70-9 111 2" stroke="#101820" stroke-width="18" stroke-linecap="round"/>
+  <path d="M138 330h144" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.24"/>
+  <text x="210" y="386" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">GKK</text>
+</svg>

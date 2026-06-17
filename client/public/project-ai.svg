@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="AI project visual">
+  <rect width="900" height="540" rx="34" fill="#101820"/>
+  <circle cx="178" cy="150" r="72" fill="#24a778"/>
+  <circle cx="712" cy="372" r="94" fill="#ff6b5f"/>
+  <path d="M182 278h536a44 44 0 0 1 44 44v78a44 44 0 0 1-44 44H182a44 44 0 0 1-44-44v-78a44 44 0 0 1 44-44z" fill="#dff6ff"/>
+  <path d="M220 342h316M220 386h438" stroke="#101820" stroke-width="24" stroke-linecap="round"/>
+  <path d="M320 136h260a42 42 0 0 1 42 42v34a42 42 0 0 1-42 42H320a42 42 0 0 1-42-42v-34a42 42 0 0 1 42-42z" fill="#ffffff"/>
+  <path d="M350 194h140" stroke="#101820" stroke-width="22" stroke-linecap="round"/>
+</svg>
