@@ -1,7 +1,6 @@
 import { Menu, Moon, Sun, X } from 'lucide-react';
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 
 const links = [
@@ -21,7 +20,6 @@ const navClass = ({ isActive }) =>
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
-  const { isAuthenticated } = useAuth();
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/85 backdrop-blur dark:border-white/10 dark:bg-ink/85">
@@ -35,9 +33,6 @@ export default function Navbar() {
               {label}
             </NavLink>
           ))}
-          <NavLink to="/admin" className={navClass}>
-            {isAuthenticated ? 'Dashboard' : 'Admin'}
-          </NavLink>
         </div>
         <div className="flex items-center gap-2">
           <button
@@ -60,7 +55,7 @@ export default function Navbar() {
       </nav>
       {open && (
         <div className="container-pad grid gap-2 pb-4 lg:hidden">
-          {[...links, [isAuthenticated ? 'Dashboard' : 'Admin', '/admin']].map(([label, to]) => (
+          {links.map(([label, to]) => (
             <NavLink key={to} to={to} onClick={() => setOpen(false)} className={navClass}>
               {label}
             </NavLink>
